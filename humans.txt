@@ -1,0 +1,10 @@
+/* TEAM */
+Creator: WonderMayank
+Site: https://wondermayank.in/
+Bots Directory: https://bots.wondermayank.in/
+Telegram: https://t.me/wondermayank
+
+/* SITE */
+Last update: 2026-12-13
+Language: English (en-IN)
+Standards: HTML5, CSS3, Schema.org JSON-LD, OpenGraph, llms.txt

@@ -1,0 +1,41 @@
+# Thunder Bots by Wondermayank
+
+> 22 free, live Telegram bots built by WonderMayank and ThunderStudy for students, creators, and daily productivity: AI study chat, PDF notes, English MCQs, study timers, weather, downloaders, PDF tools, OCR, resume builder, background remover, and more.
+
+- Main Directory: https://bots.wondermayank.in/
+- Full Reference: https://bots.wondermayank.in/llms-full.txt
+- Sitemap: https://bots.wondermayank.in/sitemap.xml
+- Creator Portfolio: https://wondermayank.in/
+- Contact / Bot Requests: https://wondermayank.in/contact (or @Mindmaster_robot on Telegram)
+- Pricing: 100% free to use on Telegram with no subscription or hidden charges.
+
+## All 22 Live Telegram Bots
+
+- [Thunder DL Bot](https://bots.wondermayank.in/thunder-dl-bot) (@thunder_dl_bot — https://t.me/thunder_dl_bot) [Tools]: Send a link and get the image or video back, right inside Telegram.
+- [Tiny 2.0](https://bots.wondermayank.in/tiny-2) (@tiny2_thunder_bot — https://t.me/tiny2_thunder_bot) [AI]: Chat with Tiny for study doubts and explanations. No usage limit.
+- [Tiny Create](https://bots.wondermayank.in/tiny-create) (@thunder_chatgpt_bot — https://t.me/thunder_chatgpt_bot) [AI]: Turn any topic into an interactive HTML study file or a study image.
+- [Tiny AI Notes](https://bots.wondermayank.in/tiny-ai-notes) (@tiny_ai_robot — https://t.me/tiny_ai_robot) [AI]: Give a topic or chapter, pick a note type and get a PDF.
+- [Tiny English](https://bots.wondermayank.in/tiny-english) (@tiny_english_robot — https://t.me/tiny_english_robot) [Study]: An English MCQ every 1.5 hours, plus a new word at 12 am and 6 pm.
+- [Quiz Timer Bot](https://bots.wondermayank.in/quiz-timer-bot) (@Quiz_Thunder_bot — https://t.me/Quiz_Thunder_bot) [Study]: Add a countdown to your quiz with /settime.
+- [Timer Bot](https://bots.wondermayank.in/timer-bot) (@Thunder_timer_bot — https://t.me/Thunder_timer_bot) [Study]: Set a timer for anything with /settime.
+- [Subject Choose Bot](https://bots.wondermayank.in/subject-choose-bot) (@Thunder_choose_bot — https://t.me/Thunder_choose_bot) [Study]: Pick subjects from a preset list or add your own.
+- [Weather Bot](https://bots.wondermayank.in/weather-bot) (@weather_thunder_robot — https://t.me/weather_thunder_robot) [Tools]: Get the weather of your city with /weather.
+- [Scribd Downloader](https://bots.wondermayank.in/scribd-downloader) (@Scribd_thunder_robot — https://t.me/Scribd_thunder_robot) [Tools]: Send a Scribd link and get a download link and a preview link.
+- [TeleRemind](https://bots.wondermayank.in/teleremind) (https://project.wondermayank.in/tools/teleremind) [Tools]: Set a reminder once and get it every day at that time.
+- [PDF Toolkit Bot](https://bots.wondermayank.in/pdf-toolkit-bot) (@pdf_thunderstudy_bot — https://t.me/pdf_thunderstudy_bot) [Tools]: Merge, split, compress and convert PDFs into other formats.
+- [Image to Text Bot](https://bots.wondermayank.in/image-to-text-bot) (@Image_text_robot — https://t.me/Image_text_robot) [Tools]: Send an image and get text, a prompt, an explanation, a translation, a solution or a caption.
+- [Homework Solver Bot](https://bots.wondermayank.in/homework-solver-bot) (@solver_thunderstudy_bot — https://t.me/solver_thunderstudy_bot) [Study]: Send an image or a text problem and get a solved PDF.
+- [Exam Alert Bot](https://bots.wondermayank.in/exam-alert-bot) (@exam_thunderstudy_bot — https://t.me/exam_thunderstudy_bot) [Study]: Give your exam name and get an update every day at 7 am.
+- [Resume Maker Bot](https://bots.wondermayank.in/resume-maker-bot) (@resumer_thunderstudy_bot — https://t.me/resumer_thunderstudy_bot) [Tools]: Send /make, answer the questions and get a resume PDF.
+- [Background Remover Bot](https://bots.wondermayank.in/background-remover-bot) (@Thunder_remover_bot — https://t.me/Thunder_remover_bot) [Tools]: Remove backgrounds, people, animals, text, watermarks or objects, and edit photos.
+- [AI Image Bot](https://bots.wondermayank.in/ai-image-bot) (@tiny_image_robot — https://t.me/tiny_image_robot) [AI]: Send a PDF or text, pick a style and get an image that explains the topic.
+- [Tiny Notes](https://bots.wondermayank.in/tiny-notes) (@Thunderstudy_notes_bot — https://t.me/Thunderstudy_notes_bot) [Study]: Give a chapter or subject, pick a format and get a PDF.
+- [Translator Bot](https://bots.wondermayank.in/translator-bot) (@translator_thunderstudy_bot — https://t.me/translator_thunderstudy_bot) [Tools]: Paste text and translate between Hindi, English and more languages.
+- [Sticker Maker Bot](https://bots.wondermayank.in/sticker-maker-bot) (@sticker_wm_bot — https://t.me/sticker_wm_bot) [Tools]: Send an image, video or GIF and get a sticker to share.
+- [Voice to Text Bot](https://bots.wondermayank.in/voice-to-text-bot) (@voice_wm_bot — https://t.me/voice_wm_bot) [Tools]: Send a voice message and get text or a .md file.
+
+## Key Questions (AEO / Quick Answers)
+
+- **Are the Wondermayank Telegram bots free?** Yes. Every bot is free to use with no subscription and no hidden charges.
+- **How do I start a bot?** Open the bot page on bots.wondermayank.in, tap "Open in Telegram", and press Start (or search the @username in Telegram).
+- **Which bot is best for studying?** Tiny 2.0 (@Tiny2_robot) for study doubts, Tiny AI Notes (@TinyNotes_robot) for PDF notes, Tiny Create (@TinyCreate_robot) for flashcards and mind maps, and Tiny English (@TinyEnglish_robot) for daily English MCQs.

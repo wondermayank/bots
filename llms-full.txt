@@ -1,0 +1,533 @@
+# Thunder Bots by Wondermayank — Full Documentation
+
+> Complete reference for all 22 free, live Telegram bots by WonderMayank and ThunderStudy on https://bots.wondermayank.in/.
+
+## Overview
+- Directory URL: https://bots.wondermayank.in/
+- Concise Index: https://bots.wondermayank.in/llms.txt
+- Sitemap: https://bots.wondermayank.in/sitemap.xml
+- Creator: WonderMayank (https://wondermayank.in/)
+- Telegram Channel / Contact: https://t.me/wondermayank | @Mindmaster_robot
+- Socials: YouTube (https://www.youtube.com/@wondermayank), Instagram (https://www.instagram.com/wondermayank), X (https://x.com/wondermayankx), Reddit (https://www.reddit.com/user/wondermayankx)
+- Pricing: 100% free on Telegram with no subscription or hidden charges.
+- Last Updated: 2026-12-13
+
+## General FAQs
+
+### Are the Wondermayank Telegram bots free?
+Yes. Every bot is free to use with no subscription and no hidden charges. A few bots have a daily or hourly fair-use limit, which is shown on each bot page.
+
+### How do I start a bot?
+Open the bot page, tap Open in Telegram, then press Start. You can also search the bot @username in Telegram.
+
+### How many bots are there?
+There are 22 free bots, all live: AI study bots, notes, timers, weather, downloaders and PDF, photo and resume tools.
+
+### Which bot is best for studying?
+Tiny 2.0 for study doubts, Tiny AI Notes for PDF notes, Tiny Create for flashcards and mind maps, and Tiny English for daily English MCQs.
+
+### How can I ask for a new bot?
+Message @Mindmaster_robot on Telegram or use wondermayank.in/contact and tell me which bot you want.
+
+---
+
+## 1. Thunder DL Bot
+- Page URL: https://bots.wondermayank.in/thunder-dl-bot
+- Telegram: @thunder_dl_bot (https://t.me/thunder_dl_bot)
+- Category: Tools
+- Price: Free (Telegram)
+- Summary: Send a link and get the image or video back, right inside Telegram.
+
+### Features
+- **Images and videos**: Download any image or video from a link without leaving Telegram.
+- **Just paste a link**: No commands to learn. Send the link as a normal message.
+- **30 links per hour**: A limit of 30 links per hour keeps the bot fast for everyone.
+
+### How to Use
+1. Open @thunder_dl_bot in Telegram and press Start.
+2. Send the link of the image or video.
+3. Get the file back in the chat.
+
+### FAQ
+- **Q: What is Thunder DL Bot?** Thunder DL Bot is a free Telegram bot by Wondermayank. Send a link and get the image or video back, right inside Telegram.
+- **Q: Is Thunder DL Bot free?** Yes. Thunder DL Bot is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Thunder DL Bot?** Open @thunder_dl_bot and press Start. Send the link of the image or video. You get the file back in the chat.
+- **Q: What is the limit of Thunder DL Bot?** Thunder DL Bot: 30 links per hour.
+- **Q: Which links work with Thunder DL Bot?** Send the link of any image or video you want to download. If one fails, try the direct link of the post.
+
+## 2. Tiny 2.0
+- Page URL: https://bots.wondermayank.in/tiny-2
+- Telegram: @tiny2_thunder_bot (https://t.me/tiny2_thunder_bot)
+- Category: AI
+- Price: Free (Telegram)
+- Summary: Chat with Tiny for study doubts and explanations. No usage limit.
+
+### Features
+- **Made for study**: Ask doubts, understand concepts and revise topics in simple language.
+- **Tiny model**: Runs on the Tiny model built for study questions.
+- **No limit**: Chat as much as you need. There is no usage limit.
+
+### How to Use
+1. Open @tiny2_thunder_bot in Telegram and press Start.
+2. Send your doubt or topic as a message.
+3. Get a clear explanation you can follow up on.
+
+### FAQ
+- **Q: What is Tiny 2.0?** Tiny 2.0 is a free Telegram bot by Wondermayank. Chat with Tiny for study doubts and explanations. No usage limit.
+- **Q: Is Tiny 2.0 free?** Yes. Tiny 2.0 is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Tiny 2.0?** Open @tiny2_thunder_bot and press Start. Send your doubt or topic as a message. You get a clear explanation you can follow up on.
+- **Q: What is the limit of Tiny 2.0?** Tiny 2.0: No usage limit.
+- **Q: Can I use Tiny 2.0 for things other than study?** Tiny 2.0 is made for study only, so it works best for school, CUET and exam-prep questions.
+
+## 3. Tiny Create
+- Page URL: https://bots.wondermayank.in/tiny-create
+- Telegram: @thunder_chatgpt_bot (https://t.me/thunder_chatgpt_bot)
+- Category: AI
+- Price: Free (Telegram)
+- Summary: Turn any topic into an interactive HTML study file or a study image.
+
+### Features
+- **/html study file**: One HTML file with flip flashcards, formulas with detailed explanations and a clickable mind map.
+- **/img study image**: A beautiful image that explains your topic at a glance.
+- **Powered by Tiny**: Both outputs are built by the Tiny model Create.
+
+### How to Use
+1. Open @thunder_chatgpt_bot in Telegram and press Start.
+2. Send /html or /img followed by your topic.
+3. Get a study file or a study image.
+
+### FAQ
+- **Q: What is Tiny Create?** Tiny Create is a free Telegram bot by Wondermayank. Turn any topic into an interactive HTML study file or a study image.
+- **Q: Is Tiny Create free?** Yes. Tiny Create is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Tiny Create?** Open @thunder_chatgpt_bot and press Start. Send /html or /img followed by your topic. You get a study file or a study image.
+- **Q: What is inside the HTML file?** Flip flashcards, formulas with detailed explanations and a clickable mind map of the topic.
+
+## 4. Tiny AI Notes
+- Page URL: https://bots.wondermayank.in/tiny-ai-notes
+- Telegram: @tiny_ai_robot (https://t.me/tiny_ai_robot)
+- Category: AI
+- Price: Free (Telegram)
+- Summary: Give a topic or chapter, pick a note type and get a PDF.
+
+### Features
+- **Four note types**: Short, detailed, exam or revision notes. You choose.
+- **PDF output**: Notes arrive as a PDF you can save, print and share.
+- **Any topic or chapter**: Type a topic or a chapter name to start.
+
+### How to Use
+1. Open @tiny_ai_robot in Telegram and press Start.
+2. Send a topic or chapter name, then pick a note type.
+3. Get your notes as a PDF.
+
+### FAQ
+- **Q: What is Tiny AI Notes?** Tiny AI Notes is a free Telegram bot by Wondermayank. Give a topic or chapter, pick a note type and get a PDF.
+- **Q: Is Tiny AI Notes free?** Yes. Tiny AI Notes is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Tiny AI Notes?** Open @tiny_ai_robot and press Start. Send a topic or chapter name, then pick a note type. You get your notes as a PDF.
+- **Q: Which note type should I pick?** Pick short for a quick read, detailed for full understanding, exam for exam preparation and revision for last-minute revision.
+
+## 5. Tiny English
+- Page URL: https://bots.wondermayank.in/tiny-english
+- Telegram: @tiny_english_robot (https://t.me/tiny_english_robot)
+- Category: Study
+- Price: Free (Telegram)
+- Summary: An English MCQ every 1.5 hours, plus a new word at 12 am and 6 pm.
+
+### Features
+- **MCQ every 1.5 hours**: A fresh English MCQ lands in your chat every 1.5 hours.
+- **Word twice a day**: One new word at 12 am and another at 6 pm.
+- **Exam practice**: Useful English practice for CUET, SSC and Banking.
+
+### How to Use
+1. Open @tiny_english_robot in Telegram and press Start.
+2. Send nothing, just keep the chat open.
+3. Get an English MCQ every 1.5 hours and a word at 12 am and 6 pm.
+
+### FAQ
+- **Q: What is Tiny English?** Tiny English is a free Telegram bot by Wondermayank. An English MCQ every 1.5 hours, plus a new word at 12 am and 6 pm.
+- **Q: Is Tiny English free?** Yes. Tiny English is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Tiny English?** Open @tiny_english_robot and press Start. Send nothing, just keep the chat open. You get an English MCQ every 1.5 hours and a word at 12 am and 6 pm.
+- **Q: When does Tiny English send the word?** It sends one word at 12 am and one at 6 pm.
+
+## 6. Quiz Timer Bot
+- Page URL: https://bots.wondermayank.in/quiz-timer-bot
+- Telegram: @Quiz_Thunder_bot (https://t.me/Quiz_Thunder_bot)
+- Category: Study
+- Price: Free (Telegram)
+- Summary: Add a countdown to your quiz with /settime.
+
+### Features
+- **Set any time**: Use /settime with the number of seconds you want.
+- **Exam pressure**: Practise answering before the timer runs out.
+- **One command**: No setup. Send the command and go.
+
+### How to Use
+1. Open @Quiz_Thunder_bot in Telegram and press Start.
+2. Send /settime followed by the time in seconds.
+3. Get a quiz timer that counts down.
+
+### FAQ
+- **Q: What is Quiz Timer Bot?** Quiz Timer Bot is a free Telegram bot by Wondermayank. Add a countdown to your quiz with /settime.
+- **Q: Is Quiz Timer Bot free?** Yes. Quiz Timer Bot is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Quiz Timer Bot?** Open @Quiz_Thunder_bot and press Start. Send /settime followed by the time in seconds. You get a quiz timer that counts down.
+- **Q: How do I set the quiz time?** Send /settime followed by the time in seconds, for example /settime 45.
+
+## 7. Timer Bot
+- Page URL: https://bots.wondermayank.in/timer-bot
+- Telegram: @Thunder_timer_bot (https://t.me/Thunder_timer_bot)
+- Category: Study
+- Price: Free (Telegram)
+- Summary: Set a timer for anything with /settime.
+
+### Features
+- **Timer for anything**: Study sessions, breaks, cooking or workouts.
+- **Seconds based**: Give the time in seconds, from a few seconds to hours.
+- **Inside Telegram**: Nothing to install.
+
+### How to Use
+1. Open @Thunder_timer_bot in Telegram and press Start.
+2. Send /settime followed by the time in seconds.
+3. Get a timer that alerts you when time is up.
+
+### FAQ
+- **Q: What is Timer Bot?** Timer Bot is a free Telegram bot by Wondermayank. Set a timer for anything with /settime.
+- **Q: Is Timer Bot free?** Yes. Timer Bot is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Timer Bot?** Open @Thunder_timer_bot and press Start. Send /settime followed by the time in seconds. You get a timer that alerts you when time is up.
+- **Q: Can I use Timer Bot for Pomodoro?** Yes. For a 25 minute session send /settime 1500.
+
+## 8. Subject Choose Bot
+- Page URL: https://bots.wondermayank.in/subject-choose-bot
+- Telegram: @Thunder_choose_bot (https://t.me/Thunder_choose_bot)
+- Category: Study
+- Price: Free (Telegram)
+- Summary: Pick subjects from a preset list or add your own.
+
+### Features
+- **Preset streams**: /commerce, /science and /humanities give ready subject lists.
+- **Your own list**: Use /your to add subjects of your own.
+- **Plan your study**: Choose what to study and start planning.
+
+### How to Use
+1. Open @Thunder_choose_bot in Telegram and press Start.
+2. Send /commerce, /science, /humanities or /your.
+3. Get your subject list.
+
+### FAQ
+- **Q: What is Subject Choose Bot?** Subject Choose Bot is a free Telegram bot by Wondermayank. Pick subjects from a preset list or add your own.
+- **Q: Is Subject Choose Bot free?** Yes. Subject Choose Bot is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Subject Choose Bot?** Open @Thunder_choose_bot and press Start. Send /commerce, /science, /humanities or /your. You get your subject list.
+- **Q: Can I add my own subjects?** Yes. Use /your and add the subjects you want.
+
+## 9. Weather Bot
+- Page URL: https://bots.wondermayank.in/weather-bot
+- Telegram: @weather_thunder_robot (https://t.me/weather_thunder_robot)
+- Category: Tools
+- Price: Free (Telegram)
+- Summary: Get the weather of your city with /weather.
+
+### Features
+- **Any city**: Send the name of your city.
+- **One command**: /weather followed by the city name.
+- **Real-time forecast**: Current weather in your chat, no app needed.
+
+### How to Use
+1. Open @weather_thunder_robot in Telegram and press Start.
+2. Send /weather followed by your city name.
+3. Get the weather of that city.
+
+### FAQ
+- **Q: What is Weather Bot?** Weather Bot is a free Telegram bot by Wondermayank. Get the weather of your city with /weather.
+- **Q: Is Weather Bot free?** Yes. Weather Bot is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Weather Bot?** Open @weather_thunder_robot and press Start. Send /weather followed by your city name. You get the weather of that city.
+- **Q: How do I check the weather of my city?** Send /weather followed by the city name, for example /weather Indore.
+
+## 10. Scribd Downloader
+- Page URL: https://bots.wondermayank.in/scribd-downloader
+- Telegram: @Scribd_thunder_robot (https://t.me/Scribd_thunder_robot)
+- Category: Tools
+- Price: Free (Telegram)
+- Summary: Send a Scribd link and get a download link and a preview link.
+
+### Features
+- **Download link**: Get a link to download the document.
+- **Preview link**: Preview the document before you download it.
+- **Paste and go**: Send the Scribd link as a normal message.
+
+### How to Use
+1. Open @Scribd_thunder_robot in Telegram and press Start.
+2. Send your Scribd link.
+3. Get a download link and a preview link.
+
+### FAQ
+- **Q: What is Scribd Downloader?** Scribd Downloader is a free Telegram bot by Wondermayank. Send a Scribd link and get a download link and a preview link.
+- **Q: Is Scribd Downloader free?** Yes. Scribd Downloader is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Scribd Downloader?** Open @Scribd_thunder_robot and press Start. Send your Scribd link. You get a download link and a preview link.
+- **Q: What do I get after sending a Scribd link?** The bot replies with a download link and a preview link.
+
+## 11. TeleRemind
+- Page URL: https://bots.wondermayank.in/teleremind
+- Telegram / Web App: https://project.wondermayank.in/tools/teleremind
+- Category: Tools
+- Price: Free (Telegram)
+- Summary: Set a reminder once and get it every day at that time.
+
+### Features
+- **Every day**: Set it once and it reminds you daily.
+- **Your time**: Pick the exact time of the reminder.
+- **Simple**: Open the tool, set the reminder, done.
+
+### How to Use
+1. Open TeleRemind in your browser.
+2. Send your reminder and the time you want it.
+3. Get a reminder every day at that time.
+
+### FAQ
+- **Q: What is TeleRemind?** TeleRemind is a free reminder tool by Wondermayank. Set a reminder once and get it every day at that time.
+- **Q: Is TeleRemind free?** Yes. TeleRemind is free to use, with no subscription and no hidden charges.
+- **Q: How do I use TeleRemind?** Open TeleRemind. Send your reminder and the time you want it. You get a reminder every day at that time.
+- **Q: How often does TeleRemind remind me?** Every day at the time you set.
+
+## 12. PDF Toolkit Bot
+- Page URL: https://bots.wondermayank.in/pdf-toolkit-bot
+- Telegram: @pdf_thunderstudy_bot (https://t.me/pdf_thunderstudy_bot)
+- Category: Tools
+- Price: Free (Telegram)
+- Summary: Merge, split, compress and convert PDFs into other formats.
+
+### Features
+- **Merge and split**: Join PDFs into one or split a PDF into parts.
+- **Compress**: Make large PDFs smaller so they are easy to share.
+- **Convert**: Convert PDFs into different formats.
+
+### How to Use
+1. Open @pdf_thunderstudy_bot in Telegram and press Start.
+2. Send your PDF files.
+3. Get the merged, split, compressed or converted file.
+
+### FAQ
+- **Q: What is PDF Toolkit Bot?** PDF Toolkit Bot is a free Telegram bot by Wondermayank. Merge, split, compress and convert PDFs into other formats.
+- **Q: Is PDF Toolkit Bot free?** Yes. PDF Toolkit Bot is free to use, with no subscription and no hidden charges.
+- **Q: How do I use PDF Toolkit Bot?** Open @pdf_thunderstudy_bot and press Start. Send your PDF files. You get the merged, split, compressed or converted file.
+
+## 13. Image to Text Bot
+- Page URL: https://bots.wondermayank.in/image-to-text-bot
+- Telegram: @Image_text_robot (https://t.me/Image_text_robot)
+- Category: Tools
+- Price: Free (Telegram)
+- Summary: Send an image and get text, a prompt, an explanation, a translation, a solution or a caption.
+
+### Features
+- **Six actions**: Convert to text, prompt, explain, translate, solve or caption.
+- **Photos and notes**: Works from any image you send.
+- **10 a day**: Up to 10 images a day.
+
+### How to Use
+1. Open @Image_text_robot in Telegram and press Start.
+2. Send an image.
+3. Get text, a prompt, an explanation, a translation, a solution or a caption.
+
+### FAQ
+- **Q: What is Image to Text Bot?** Image to Text Bot is a free Telegram bot by Wondermayank. Send an image and get text, a prompt, an explanation, a translation, a solution or a caption.
+- **Q: Is Image to Text Bot free?** Yes. Image to Text Bot is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Image to Text Bot?** Open @Image_text_robot and press Start. Send an image. You get text, a prompt, an explanation, a translation, a solution or a caption.
+- **Q: What is the limit of Image to Text Bot?** Image to Text Bot: 10 images a day.
+
+## 14. Homework Solver Bot
+- Page URL: https://bots.wondermayank.in/homework-solver-bot
+- Telegram: @solver_thunderstudy_bot (https://t.me/solver_thunderstudy_bot)
+- Category: Study
+- Price: Free (Telegram)
+- Summary: Send an image or a text problem and get a solved PDF.
+
+### Features
+- **Image or text**: Send a photo of the problem or type it.
+- **Solved PDF**: The solution comes as a PDF you can save.
+- **10 a day**: Up to 10 problems a day.
+
+### How to Use
+1. Open @solver_thunderstudy_bot in Telegram and press Start.
+2. Send an image or text of the problem.
+3. Get a solved PDF.
+
+### FAQ
+- **Q: What is Homework Solver Bot?** Homework Solver Bot is a free Telegram bot by Wondermayank. Send an image or a text problem and get a solved PDF.
+- **Q: Is Homework Solver Bot free?** Yes. Homework Solver Bot is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Homework Solver Bot?** Open @solver_thunderstudy_bot and press Start. Send an image or text of the problem. You get a solved PDF.
+- **Q: What is the limit of Homework Solver Bot?** Homework Solver Bot: 10 a day.
+
+## 15. Exam Alert Bot
+- Page URL: https://bots.wondermayank.in/exam-alert-bot
+- Telegram: @exam_thunderstudy_bot (https://t.me/exam_thunderstudy_bot)
+- Category: Study
+- Price: Free (Telegram)
+- Summary: Give your exam name and get an update every day at 7 am.
+
+### Features
+- **Your exam**: Tell the bot which exam you are preparing for.
+- **Every day at 7 am**: An update reaches you each morning.
+- **Stay on top**: Keep up with your exam news in one chat.
+
+### How to Use
+1. Open @exam_thunderstudy_bot in Telegram and press Start.
+2. Send your exam name.
+3. Get an update every day at 7 am.
+
+### FAQ
+- **Q: What is Exam Alert Bot?** Exam Alert Bot is a free Telegram bot by Wondermayank. Give your exam name and get an update every day at 7 am.
+- **Q: Is Exam Alert Bot free?** Yes. Exam Alert Bot is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Exam Alert Bot?** Open @exam_thunderstudy_bot and press Start. Send your exam name. You get an update every day at 7 am.
+
+## 16. Resume Maker Bot
+- Page URL: https://bots.wondermayank.in/resume-maker-bot
+- Telegram: @resumer_thunderstudy_bot (https://t.me/resumer_thunderstudy_bot)
+- Category: Tools
+- Price: Free (Telegram)
+- Summary: Send /make, answer the questions and get a resume PDF.
+
+### Features
+- **Question by question**: Answer simple questions, no template to fill.
+- **Resume PDF**: Get a ready resume as a PDF.
+- **2 a day**: Make up to 2 resumes a day.
+
+### How to Use
+1. Open @resumer_thunderstudy_bot in Telegram and press Start.
+2. Send /make, then answer the questions.
+3. Get your resume as a PDF.
+
+### FAQ
+- **Q: What is Resume Maker Bot?** Resume Maker Bot is a free Telegram bot by Wondermayank. Send /make, answer the questions and get a resume PDF.
+- **Q: Is Resume Maker Bot free?** Yes. Resume Maker Bot is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Resume Maker Bot?** Open @resumer_thunderstudy_bot and press Start. Send /make, then answer the questions. You get your resume as a PDF.
+- **Q: What is the limit of Resume Maker Bot?** Resume Maker Bot: 2 a day.
+
+## 17. Background Remover Bot
+- Page URL: https://bots.wondermayank.in/background-remover-bot
+- Telegram: @Thunder_remover_bot (https://t.me/Thunder_remover_bot)
+- Category: Tools
+- Price: Free (Telegram)
+- Summary: Remove backgrounds, people, animals, text, watermarks or objects, and edit photos.
+
+### Features
+- **Remove**: Background, person, animal, text or watermark, and objects.
+- **Edit**: Blur background, sharpen or enhance, passport photo, sticker and colour background.
+- **5 a day**: Up to 5 images a day.
+
+### How to Use
+1. Open @Thunder_remover_bot in Telegram and press Start.
+2. Send your image and the tool you want.
+3. Get the edited image.
+
+### FAQ
+- **Q: What is Background Remover Bot?** Background Remover Bot is a free Telegram bot by Wondermayank. Remove backgrounds, people, animals, text, watermarks or objects, and edit photos.
+- **Q: Is Background Remover Bot free?** Yes. Background Remover Bot is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Background Remover Bot?** Open @Thunder_remover_bot and press Start. Send your image and the tool you want. You get the edited image.
+- **Q: What is the limit of Background Remover Bot?** Background Remover Bot: 5 images a day.
+
+## 18. AI Image Bot
+- Page URL: https://bots.wondermayank.in/ai-image-bot
+- Telegram: @tiny_image_robot (https://t.me/tiny_image_robot)
+- Category: AI
+- Price: Free (Telegram)
+- Summary: Send a PDF or text, pick a style and get an image that explains the topic.
+
+### Features
+- **PDF or text**: Send a PDF or type your text.
+- **Three styles**: Notes, Infographic or Mascot Explain.
+- **Easy to understand**: One image that explains the topic simply.
+
+### How to Use
+1. Open @tiny_image_robot in Telegram and press Start.
+2. Send a PDF or text, then pick Notes, Infographic or Mascot Explain.
+3. Get an image that explains the topic simply.
+
+### FAQ
+- **Q: What is AI Image Bot?** AI Image Bot is a free Telegram bot by Wondermayank. Send a PDF or text, pick a style and get an image that explains the topic.
+- **Q: Is AI Image Bot free?** Yes. AI Image Bot is free to use, with no subscription and no hidden charges.
+- **Q: How do I use AI Image Bot?** Open @tiny_image_robot and press Start. Send a PDF or text, then pick Notes, Infographic or Mascot Explain. You get an image that explains the topic simply.
+
+## 19. Tiny Notes
+- Page URL: https://bots.wondermayank.in/tiny-notes
+- Telegram: @Thunderstudy_notes_bot (https://t.me/Thunderstudy_notes_bot)
+- Category: Study
+- Price: Free (Telegram)
+- Summary: Give a chapter or subject, pick a format and get a PDF.
+
+### Features
+- **Class 9 to 12 and CUET**: New notes made for school classes and CUET.
+- **Six formats**: Cheatsheet, assertion and reason, MCQ, image based question, important questions and NCERT special.
+- **NCERT special**: The important NCERT lines in one PDF.
+
+### How to Use
+1. Open @Thunderstudy_notes_bot in Telegram and press Start.
+2. Send a chapter or subject, then pick a format.
+3. Get a PDF in that format.
+
+### FAQ
+- **Q: What is Tiny Notes?** Tiny Notes is a free Telegram bot by Wondermayank. Give a chapter or subject, pick a format and get a PDF.
+- **Q: Is Tiny Notes free?** Yes. Tiny Notes is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Tiny Notes?** Open @Thunderstudy_notes_bot and press Start. Send a chapter or subject, then pick a format. You get a PDF in that format.
+
+## 20. Translator Bot
+- Page URL: https://bots.wondermayank.in/translator-bot
+- Telegram: @translator_thunderstudy_bot (https://t.me/translator_thunderstudy_bot)
+- Category: Tools
+- Price: Free (Telegram)
+- Summary: Paste text and translate between Hindi, English and more languages.
+
+### Features
+- **Hindi and English**: Translate both ways.
+- **More languages**: More languages are planned.
+- **Paste and pick**: Paste your text and select the language.
+
+### How to Use
+1. Open @translator_thunderstudy_bot in Telegram and press Start.
+2. Send the text you want to translate, then pick a language.
+3. Get the translated text.
+
+### FAQ
+- **Q: What is Translator Bot?** Translator Bot is a free Telegram bot by Wondermayank. Paste text and translate between Hindi, English and more languages.
+- **Q: Is Translator Bot free?** Yes. Translator Bot is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Translator Bot?** Open @translator_thunderstudy_bot and press Start. Send the text you want to translate, then pick a language. You get the translated text.
+
+## 21. Sticker Maker Bot
+- Page URL: https://bots.wondermayank.in/sticker-maker-bot
+- Telegram: @sticker_wm_bot (https://t.me/sticker_wm_bot)
+- Category: Tools
+- Price: Free (Telegram)
+- Summary: Send an image, video or GIF and get a sticker to share.
+
+### Features
+- **Image, video or GIF**: Send any of the three.
+- **Auto resize**: The bot resizes it to fit the request.
+- **Single stickers**: Makes a sticker to share, not a sticker pack.
+
+### How to Use
+1. Open @sticker_wm_bot in Telegram and press Start.
+2. Send an image, video or GIF.
+3. Get a resized sticker ready to share.
+
+### FAQ
+- **Q: What is Sticker Maker Bot?** Sticker Maker Bot is a free Telegram bot by Wondermayank. Send an image, video or GIF and get a sticker to share.
+- **Q: Is Sticker Maker Bot free?** Yes. Sticker Maker Bot is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Sticker Maker Bot?** Open @sticker_wm_bot and press Start. Send an image, video or GIF. You get a resized sticker ready to share.
+
+## 22. Voice to Text Bot
+- Page URL: https://bots.wondermayank.in/voice-to-text-bot
+- Telegram: @voice_wm_bot (https://t.me/voice_wm_bot)
+- Category: Tools
+- Price: Free (Telegram)
+- Summary: Send a voice message and get text or a .md file.
+
+### Features
+- **Voice to text**: Turn speech into text.
+- **.md file**: Get the result as a Markdown file.
+- **Voice in, text out**: Send a voice message and read it back.
+
+### How to Use
+1. Open @voice_wm_bot in Telegram and press Start.
+2. Send a voice message.
+3. Get the text or a .md file.
+
+### FAQ
+- **Q: What is Voice to Text Bot?** Voice to Text Bot is a free Telegram bot by Wondermayank. Send a voice message and get text or a .md file.
+- **Q: Is Voice to Text Bot free?** Yes. Voice to Text Bot is free to use, with no subscription and no hidden charges.
+- **Q: How do I use Voice to Text Bot?** Open @voice_wm_bot and press Start. Send a voice message. You get the text or a .md file.
